@@ -1,8 +1,7 @@
 # automated-lead-finder
 
-![python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
+[![tests](https://github.com/michaelsimunec/automated-lead-finder/actions/workflows/tests.yml/badge.svg)](https://github.com/michaelsimunec/automated-lead-finder/actions/workflows/tests.yml) ![python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![licence MIT](https://img.shields.io/badge/licence-MIT-green)
-![tests 58 passing](https://img.shields.io/badge/tests-58%20passing-brightgreen)
 ![no API key needed](https://img.shields.io/badge/demo-no%20API%20key%20needed-lightgrey)
 ![stdlib only](https://img.shields.io/badge/dependencies-none-blue)
 
