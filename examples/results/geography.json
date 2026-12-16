@@ -1,0 +1,158 @@
+{
+ "rules": [
+  {
+   "query": "roofing Fernhollow",
+   "results": [
+    {
+     "title": "Hartwell & Sons Roofing | roofing in Fernhollow",
+     "url": "https://hartwell-roofing.test/",
+     "snippet": "Family owned roof repair and replacement in Fernhollow and Millrace. Free estimates."
+    },
+    {
+     "title": "Tanner's Ford Roofing | roofing in Fernhollow",
+     "url": "https://tannersford-roofing.example/",
+     "snippet": "Owner-operated roofer for Tanner's Ford and Fernhollow homes. Emergency leak repair."
+    },
+    {
+     "title": "Roofers in Fernhollow | Roofers Directory",
+     "url": "https://roofers-directory.example/fernhollow/roofing",
+     "snippet": "Browse roofers in Fernhollow."
+    },
+    {
+     "title": "Hartwell & Sons Roofing profile | Roofers Directory",
+     "url": "https://roofers-directory.example/biz/hartwell",
+     "snippet": "Reviews and details."
+    },
+    {
+     "title": "RoofKing National | roofing franchise",
+     "url": "https://roofking.example/",
+     "snippet": "A national franchise with roofing offices coast to coast."
+    },
+    {
+     "title": "QuoteHub: compare quotes from roofing pros",
+     "url": "https://quotehub.example/roofing/fernhollow",
+     "snippet": "Get free quotes and find a pro."
+    },
+    {
+     "title": "7 best roofing companies in Fernhollow",
+     "url": "https://fernhollow-homeguide.example/best-roofing-companies",
+     "snippet": "Our picks of local roofers."
+    }
+   ]
+  },
+  {
+   "query": "roofing Millrace Fernhollow",
+   "results": [
+    {
+     "title": "Hartwell & Sons Roofing | roofing in Fernhollow",
+     "url": "https://hartwell-roofing.test/",
+     "snippet": "Family owned roof repair and replacement in Fernhollow and Millrace. Free estimates."
+    },
+    {
+     "title": "Highgate Roof Repair | roofing in Fernhollow",
+     "url": "https://highgate-roofrepair.test/",
+     "snippet": "Roof repair in Highgate Row, Fernhollow."
+    },
+    {
+     "title": "Quarry Lane Roofers | roofing in Fernhollow",
+     "url": "https://quarrylane-roofers.example/",
+     "snippet": "Quarry Lane Roofers: replacement roofs, insured, serving Fernhollow."
+    }
+   ]
+  },
+  {
+   "query": "roofing Tanner's Ford Fernhollow",
+   "results": [
+    {
+     "title": "Tanner's Ford Roofing | roofing in Fernhollow",
+     "url": "https://tannersford-roofing.example/",
+     "snippet": "Owner-operated roofer for Tanner's Ford and Fernhollow homes. Emergency leak repair."
+    },
+    {
+     "title": "Weatherguard Roofing | roofing in Fernhollow",
+     "url": "https://weatherguard-roofing.example/",
+     "snippet": "Weatherguard Roofing, roofing for Fernhollow."
+    }
+   ]
+  },
+  {
+   "query": "roofing Highgate Row Fernhollow",
+   "results": [
+    {
+     "title": "Highgate Roof Repair | roofing in Fernhollow",
+     "url": "https://highgate-roofrepair.test/",
+     "snippet": "Roof repair in Highgate Row, Fernhollow."
+    },
+    {
+     "title": "Ironvale Roofing Co. | roofing in Fernhollow",
+     "url": "https://ironvale-roofing.test/",
+     "snippet": "Ironvale Roofing serves Fernhollow and Wexley Cross."
+    }
+   ]
+  },
+  {
+   "query": "roofing Quarry Lane Fernhollow",
+   "results": [
+    {
+     "title": "Quarry Lane Roofers | roofing in Fernhollow",
+     "url": "https://quarrylane-roofers.example/",
+     "snippet": "Quarry Lane Roofers: replacement roofs, insured, serving Fernhollow."
+    }
+   ]
+  },
+  {
+   "query": "roofing Ashbourne Falls",
+   "results": [
+    {
+     "title": "Copperline Roofing | roofing in Fernhollow",
+     "url": "https://copperline-roofing.example/",
+     "snippet": "Copperline Roofing, Ashbourne Falls. We travel to Fernhollow for replacement roofs."
+    },
+    {
+     "title": "Brightside Roof Care | roofing in Fernhollow",
+     "url": "https://brightside-roofcare.test/",
+     "snippet": "Brightside Roof Care: gutters and small roof repairs."
+    },
+    {
+     "title": "Pell Street Roofing | Social",
+     "url": "https://social.example/pellstreetroofing",
+     "snippet": "Local roofer posts and photos."
+    }
+   ]
+  },
+  {
+   "query": "roofing Wexley Cross",
+   "results": [
+    {
+     "title": "Ironvale Roofing Co. | roofing in Fernhollow",
+     "url": "https://ironvale-roofing.test/",
+     "snippet": "Ironvale Roofing serves Fernhollow and Wexley Cross."
+    },
+    {
+     "title": "Copperline Roofing | roofing in Fernhollow",
+     "url": "https://copperline-roofing.example/",
+     "snippet": "Copperline Roofing, Ashbourne Falls. We travel to Fernhollow for replacement roofs."
+    }
+   ]
+  },
+  {
+   "query": "roofing Q7A",
+   "results": [
+    {
+     "title": "Stonebridge Slate and Tile | roofing in Fernhollow",
+     "url": "https://stonebridge-slate.example/",
+     "snippet": "Slate and tile roofing, Q7A area."
+    },
+    {
+     "title": "Hartwell & Sons Roofing | roofing in Fernhollow",
+     "url": "https://hartwell-roofing.test/",
+     "snippet": "Family owned roof repair and replacement in Fernhollow and Millrace. Free estimates."
+    }
+   ]
+  },
+  {
+   "query": "roofing Q7B",
+   "results": []
+  }
+ ]
+}

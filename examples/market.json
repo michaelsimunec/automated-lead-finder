@@ -1,0 +1,13 @@
+{
+  "trade": "roofing",
+  "town": "Fernhollow",
+  "neighbourhoods": ["Millrace", "Tanner's Ford", "Highgate Row", "Quarry Lane"],
+  "nearby_towns": ["Ashbourne Falls", "Wexley Cross"],
+  "postal_prefixes": ["Q7A", "Q7B"],
+  "service_keywords": ["roof repair", "roof replacement"],
+  "directories": ["roofers-directory.example"],
+  "aggregators": ["quotehub.example"],
+  "chains": ["RoofKing National"],
+  "social_sites": ["social.example"],
+  "social_domains": ["social.example"]
+}

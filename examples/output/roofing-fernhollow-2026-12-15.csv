@@ -1,0 +1,15 @@
+fit,business,why,email,phone,person,site,areas_served,established_years,trade,town,source,notes
+yes,Harrow and Daughters Roofing,"owner-run, 14 years in business, published contact",harrow@harrow-roofing.test,555-0114,,https://harrow-roofing.test,Fernhollow; Millrace,14,roofing,Fernhollow,directory:roofers-directory.example,
+yes,Hartwell & Sons Roofing,"owner-run, 22 years in business, published contact",office@hartwell-roofing.test,555-0101,Daniel Hartwell,https://hartwell-roofing.test,Fernhollow; Millrace,22,roofing,Fernhollow,roofing Fernhollow,
+yes,Marlow Family Roofing,"owner-run, 28 years in business, published contact",marlow@marlow-roofing.test,555-0109,Joss Marlow,https://marlow-roofing.test,Fernhollow,28,roofing,Fernhollow,best roofing Fernhollow,
+yes,Tanner's Ford Roofing,"owner-run, published contact, serves the market",service@tannersford-roofing.example,555-0102,,https://tannersford-roofing.example,Fernhollow; Tanner's Ford,,roofing,Fernhollow,roofing Fernhollow,
+yes,Greywater Roofing,"8 years in business, published contact, serves the market",crew@greywater-roofing.test,555-0112,,https://greywater-roofing.test,Fernhollow; Highgate Row,8,roofing,Fernhollow,roof repair Fernhollow,
+yes,Lindqvist Roofing,"17 years in business, published contact, serves the market",dispatch@lindqvist-roofing.example,,,https://lindqvist-roofing.example,Fernhollow,17,roofing,Fernhollow,directory:roofers-directory.example,
+yes,Quarry Lane Roofers,"published contact, serves the market, offers emergency",hello@quarrylane-roofers.example,(555) 555-0104,Marta Quill,https://quarrylane-roofers.example,Fernhollow; Quarry Lane,,roofing,Fernhollow,roofing Millrace Fernhollow,
+maybe,Brightside Roof Care,"published contact, serves the market",,555-0107,,https://brightside-roofcare.test,Fernhollow,,roofing,Fernhollow,roofing Ashbourne Falls,no email published; contact page: https://brightside-roofcare.test/contact
+maybe,Elmstead Roofing,"6 years in business, published contact, serves the market",jobs@elmstead-roofing.example,555-0113,,https://elmstead-roofing.example,Fernhollow; Wexley Cross,6,roofing,Fernhollow,directory:roofers-directory.example,
+maybe,Highgate Roof Repair,"12 years in business, published contact, serves the market",,555-0103,,https://highgate-roofrepair.test,Fernhollow; Highgate Row,12,roofing,Fernhollow,roofing Millrace Fernhollow,no email published; contact page: https://highgate-roofrepair.test/contact
+,Oakhurst Roofing,,,,,https://oakhurst-roofing.test,,,roofing,Fernhollow,directory:roofers-directory.example,"discovered-only: not enriched yet, resumed on the next run"
+,Pell Street Roofing,,,,,,,,roofing,Fernhollow,roofing Ashbourne Falls,"discovered-only: not enriched yet, resumed on the next run"
+,Stonebridge Slate and Tile,,,,,https://stonebridge-slate.example,,,roofing,Fernhollow,roofing Q7A,"discovered-only: not enriched yet, resumed on the next run"
+,Weatherguard Roofing,,,,,https://weatherguard-roofing.example,,,roofing,Fernhollow,roofing Tanner's Ford Fernhollow,"discovered-only: not enriched yet, resumed on the next run"

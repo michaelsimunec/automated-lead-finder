@@ -1,0 +1,85 @@
+{
+ "rules": [
+  {
+   "when": [
+    "roof repair"
+   ],
+   "results": [
+    {
+     "title": "Greywater Roofing | roofing in Fernhollow",
+     "url": "https://greywater-roofing.test/",
+     "snippet": "Greywater Roofing: roof repair near Fernhollow."
+    },
+    {
+     "title": "Highgate Roof Repair | roofing in Fernhollow",
+     "url": "https://highgate-roofrepair.test/",
+     "snippet": "Roof repair in Highgate Row, Fernhollow."
+    }
+   ]
+  },
+  {
+   "when": [
+    "roof replacement"
+   ],
+   "results": [
+    {
+     "title": "Hartwell & Sons Roofing | roofing in Fernhollow",
+     "url": "https://hartwell-roofing.test/",
+     "snippet": "Family owned roof repair and replacement in Fernhollow and Millrace. Free estimates."
+    },
+    {
+     "title": "Copperline Roofing | roofing in Fernhollow",
+     "url": "https://copperline-roofing.example/",
+     "snippet": "Copperline Roofing, Ashbourne Falls. We travel to Fernhollow for replacement roofs."
+    }
+   ]
+  },
+  {
+   "when": [
+    "best roofing"
+   ],
+   "results": [
+    {
+     "title": "Marlow Family Roofing | roofing in Fernhollow",
+     "url": "https://marlow-roofing.test/",
+     "snippet": "Marlow Family Roofing reviews: a family business in Fernhollow."
+    },
+    {
+     "title": "Hartwell & Sons Roofing | roofing in Fernhollow",
+     "url": "https://hartwell-roofing.test/",
+     "snippet": "Family owned roof repair and replacement in Fernhollow and Millrace. Free estimates."
+    }
+   ]
+  },
+  {
+   "when": [
+    "top rated roofing"
+   ],
+   "results": [
+    {
+     "title": "Marlow Family Roofing | roofing in Fernhollow",
+     "url": "https://marlow-roofing.test/",
+     "snippet": "Marlow Family Roofing reviews: a family business in Fernhollow."
+    }
+   ]
+  },
+  {
+   "when": [
+    "roofing",
+    "reviews"
+   ],
+   "results": [
+    {
+     "title": "Tanner's Ford Roofing | roofing in Fernhollow",
+     "url": "https://tannersford-roofing.example/",
+     "snippet": "Owner-operated roofer for Tanner's Ford and Fernhollow homes. Emergency leak repair."
+    },
+    {
+     "title": "Marlow Family Roofing | roofing in Fernhollow",
+     "url": "https://marlow-roofing.test/",
+     "snippet": "Marlow Family Roofing reviews: a family business in Fernhollow."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "description": "An owner-run local roofing firm with a high value per job, an established local presence and a public website.",
+  "min_years": 3,
+  "good_terms": ["emergency", "replacement", "commercial", "free estimate", "insured"],
+  "bad_terms": ["handyman", "diy"],
+  "yes_at": 4,
+  "maybe_at": 2
+}
