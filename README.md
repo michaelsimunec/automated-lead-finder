@@ -42,35 +42,39 @@ So the tool works in two passes. The first pass collects names and domains widel
 ## How it works
 
 ```mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 400
+---
 flowchart TB
-    start([trade + town + market file + ICP]) --> resume{carry-over<br/>from last run?}
-    resume -- yes --> enrichA[Pass 2: enrich the carry-over first]
-    resume -- no --> geo
-    enrichA --> met{target or<br/>budget reached?}
-    met -- yes --> export
-    met -- no --> geo
+    start(["Trade + town + market file + ICP"]) ==> resume{{"Carry-over from last run?"}}
+    resume ==>|no| geo
+    resume -->|yes, enrich it first| home
 
-    subgraph P1[Pass 1: discovery, names and domains only]
-        geo[Geography ladder: town, neighbourhoods,<br/>nearby towns, postal prefixes] --> dir[Directory list pages<br/>until exhausted]
-        dir --> rounds[Angle rounds: service variants,<br/>best / top / reviews, social-only]
-        rounds --> sat{N fresh rounds in a row<br/>with nothing new?}
-        sat -- no --> rounds
-        sat -- yes --> pool[(independents with own domain)]
-        filter[Drop chains, franchises,<br/>aggregators, directories] -.-> pool
-        dedupe[Dedupe: known companies,<br/>outreach window] -.-> pool
+    subgraph P1["Pass 1 · Discovery: names and domains only"]
+        geo["Geography ladder: town, neighbourhoods, nearby towns, postal prefixes"] ==> dir["Directory list pages, until exhausted"]
+        dir ==> rounds["Angle rounds: service variants, best / top, reviews, social-only"]
+        rounds ==> sat{{"N rounds with nothing new?"}}
+        sat -->|no| rounds
+        sat ==>|"yes: drop chains, dedupe"| pool[("Independents with their own domain")]
     end
 
-    pool --> order[Order by owner-operated signals]
-    order --> P2
+    pool ==>|"ordered by owner-operated signals"| home
 
-    subgraph P2[Pass 2: enrichment, run-wide fetch budget]
-        home[Fetch 1: home page] --> contact[Fetch 2: contact or about page,<br/>only if no email yet]
-        contact --> score[Fit score: yes / maybe / no + reason]
+    subgraph P2["Pass 2 · Enrichment: one fetch budget for the run"]
+        home["Fetch 1: home page"] ==> contact["Fetch 2: contact or about page, only if no email yet"]
+        contact ==> score{{"Fit score: yes, maybe or no, with a reason"}}
     end
 
-    P2 --> export[CSV + notes + runs.jsonl]
-    P2 --> state[(State file: discovered-only<br/>carry-over)]
-    state -.-> resume
+    score ==> export(["CSV + notes + runs.jsonl"])
+    pool -.->|over budget| state[("State file: carry-over")]
+    state -.->|next run| resume
+
+    style P1 fill:transparent,stroke:#8b949e,stroke-dasharray:4 3
+    style P2 fill:transparent,stroke:#8b949e,stroke-dasharray:4 3
+    classDef out fill:#1a7f37,stroke:#1a7f37,color:#ffffff
+    class export out
 ```
 
 For each run:
